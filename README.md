@@ -8,7 +8,9 @@
 
 ## Скачать
 
-- [Rekindled-RU-v1.0.zip](https://github.com/neoru-droid/rekindled-ru/releases/download/v1.0.0/Rekindled-RU-v1.0.zip) - единый архив для Windows и Steam Deck / Linux (`Rekindled-RU-Setup.exe` + `install-steamdeck.sh`).
+**[Скачать русификатор v1.0 (ZIP)](https://github.com/neoru-droid/rekindled-ru/releases/download/v1.0.0/Rekindled-RU-v1.0.zip)** · [Все версии](https://github.com/neoru-droid/rekindled-ru/releases) · [Как установить](#установка)
+
+Единый архив для Windows и Steam Deck / Linux (`Rekindled-RU-Setup.exe` + `install-steamdeck.sh`).
 
 ## Установка
 
@@ -24,6 +26,15 @@ chmod +x install-steamdeck.sh
 ./install-steamdeck.sh
 ```
 2. Для возврата оригинала: `./install-steamdeck.sh --uninstall`.
+
+После установки папка игры выглядит так:
+
+```text
+Rekindled/
+  CozyTavern.exe
+  Rekindled/Content/Paks/Rekindled-Windows.pak
+  ru_backup_orig/
+```
 
 ## Скриншоты
 
