@@ -8,15 +8,15 @@
 
 ## Скачать
 
-**[Скачать русификатор v1.0 (ZIP)](https://github.com/neoru-droid/rekindled-ru/releases/download/v1.0.0/Rekindled-RU-v1.0.zip)** · [Все версии](https://github.com/neoru-droid/rekindled-ru/releases) · [Как установить](#установка)
+**[Скачать русификатор v1.1 (0 .exe, ZIP)](https://github.com/neoru-droid/rekindled-ru/releases/latest)** · **VirusTotal:** [0/65](https://www.virustotal.com/gui/file/8387032e51137a92bf1f87a1d31af0cad6ad01f6ffc5c84d8148b0ce9a83fb26) · [Все версии](https://github.com/neoru-droid/rekindled-ru/releases) · [Как установить](#установка)
 
-Единый архив для Windows и Steam Deck / Linux (`Rekindled-RU-Setup.exe` + `install-steamdeck.sh`).
+Единый архив для Windows и Steam Deck / Linux без `.exe` (`Rekindled-RU-Install.bat` + `install-steamdeck.sh`).
 
 ## Установка
 
-### Windows
-1. Закройте игру и распакуйте `Rekindled-RU-v1.0.zip` в любую папку.
-2. Запустите `Rekindled-RU-Setup.exe`, проверьте путь к папке Steam `Rekindled` и нажмите **«Установить русификатор»**.
+### Windows (0 .exe)
+1. Закройте игру и распакуйте `Rekindled-RU-v1.1.zip` целиком в любую папку.
+2. Запустите `Rekindled-RU-Install.bat`, проверьте путь к папке Steam `Rekindled` и нажмите **«Установить русификатор»**.
 3. Для возврата оригинала откройте установщик и нажмите **«Вернуть оригинал»**.
 
 ### Steam Deck / Linux
