@@ -2,21 +2,21 @@
 
 ![Обложка русификатора Rekindled: Cozy Tavern Life](docs/screenshots/cover_wide.png)
 
-1 630 переведённых строк (интерфейс, настройки, реплики Драко, задания, рецепты, блюда, растения, мебель и имена гостей) и 4 кириллических шрифта (`Alice`, `Lora`, `Balsamiq Sans`, `Bellota Text`). Проверено на версии `1.0` (сборка Steam `26897379`).
+Русский перевод меню, интерфейса, настроек, диалогов Драко, заданий, рецептов, блюд, растений, мебели и имён гостей с поддержкой кириллицы.
 
-Перевод сделан с помощью нейросети и проверен в игре. Найдёте опечатку или косяк - пишите в [Issues](https://github.com/neoru-droid/rekindled-ru/issues), поправлю.
+Перевод сделан с помощью нейросети и проверен в игре. Если найдёте опечатку или неточность, пишите в [Issues](https://github.com/neoru-droid/rekindled-ru/issues) или присылайте правку словаря из папки `translations/`.
 
 ## Скачать
 
-**[Скачать русификатор v1.1 (ZIP)](https://github.com/neoru-droid/rekindled-ru/releases/latest)** · **VirusTotal:** [0/65](https://www.virustotal.com/gui/file/8387032e51137a92bf1f87a1d31af0cad6ad01f6ffc5c84d8148b0ce9a83fb26) · [Все версии](https://github.com/neoru-droid/rekindled-ru/releases) · [Как установить](#установка)
+**[Скачать русификатор v1.2 (ZIP)](https://github.com/neoru-droid/rekindled-ru/releases/latest)** · **VirusTotal:** [0/65](https://www.virustotal.com/gui/file/fe18860f6362edf35320b0c08632315728051ea1332d8229796aa3042338138a) · [Все версии](https://github.com/neoru-droid/rekindled-ru/releases) · [Как установить](#установка)
 
-Единый архив для Windows и Steam Deck / Linux без `.exe` (`Rekindled-RU-Install.bat` + `install-steamdeck.sh`).
+Единый архив для Windows и Steam Deck / Linux (`Rekindled-RU-Install.bat` и `install-steamdeck.sh`).
 
 ## Установка
 
 ### Windows
-1. Закройте игру и распакуйте `Rekindled-RU-v1.1.zip` целиком в любую папку.
-2. Запустите `Rekindled-RU-Install.bat`, проверьте путь к папке Steam `Rekindled` и нажмите **«Установить русификатор»**.
+1. Закройте игру и распакуйте `Rekindled-RU-v1.2.zip` целиком в любую папку.
+2. Запустите `Rekindled-RU-Install.bat`, проверьте путь к папке игры и нажмите **«Установить русификатор»**.
 3. Для возврата оригинала откройте установщик и нажмите **«Вернуть оригинал»**.
 
 ### Steam Deck / Linux
@@ -26,15 +26,6 @@ chmod +x install-steamdeck.sh
 ./install-steamdeck.sh
 ```
 2. Для возврата оригинала: `./install-steamdeck.sh --uninstall`.
-
-После установки папка игры выглядит так:
-
-```text
-Rekindled/
-  CozyTavern.exe
-  Rekindled/Content/Paks/Rekindled-Windows.pak
-  ru_backup_orig/
-```
 
 ## Скриншоты
 
